@@ -1080,3 +1080,184 @@ footer a:hover {
         background-color: var(--blanco);
     }
 }
+
+/* =========================
+   ACTUALIZACIÓN DEL CV
+========================= */
+
+/* Evita que la navegación fija oculte los títulos de sección. */
+html {
+    scroll-padding-top: 95px;
+}
+
+.enlaces {
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    column-gap: 22px;
+    row-gap: 4px;
+}
+
+.boton:focus-visible,
+.enlaces a:focus-visible,
+.contacto-enlaces a:focus-visible,
+.enlace-certificado:focus-visible {
+    outline: 3px solid var(--naranja);
+    outline-offset: 4px;
+}
+
+/* Proyecto principal: SAIA. */
+.tarjeta-proyecto.proyecto-destacado {
+    grid-column: 1 / -1;
+    border-left: 6px solid var(--naranja);
+}
+
+/* Sección de certificaciones. */
+.certificaciones-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.tarjeta-certificacion {
+    background-color: var(--blanco);
+    border: 1px solid var(--gris-borde);
+    border-radius: var(--radio);
+    padding: 28px;
+    box-shadow: 0 12px 30px rgba(16, 47, 63, 0.08);
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+}
+
+.icono-certificacion {
+    width: 54px;
+    height: 54px;
+    flex: 0 0 54px;
+    border-radius: 14px;
+    background-color: var(--naranja-claro);
+    color: #b86519;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+}
+
+.contenido-certificacion {
+    min-width: 0;
+    flex: 1;
+}
+
+.contenido-certificacion h3 {
+    color: var(--azul-oscuro);
+    font-size: 21px;
+    line-height: 1.3;
+    margin-bottom: 6px;
+}
+
+.institucion-certificacion {
+    color: var(--azul-medio);
+    font-weight: bold;
+}
+
+.fecha-certificacion {
+    color: #a75b1b;
+    font-size: 14px;
+    font-weight: bold;
+    margin-top: 5px;
+}
+
+.descripcion-certificacion {
+    color: var(--gris-texto);
+    margin-top: 12px;
+}
+
+.enlace-certificado {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 18px;
+    padding: 9px 15px;
+    border: 1px solid #c9dce5;
+    border-radius: 999px;
+    color: var(--azul-medio);
+    font-weight: bold;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.enlace-certificado:hover {
+    background-color: var(--azul-medio);
+    color: var(--blanco);
+}
+
+/* Varias tarjetas de experiencia, incluida la representación estudiantil. */
+.experiencia + .experiencia {
+    margin-top: 24px;
+}
+
+.datos-rapidos i,
+.grupo-encabezado i,
+.contacto-enlaces i,
+.contacto-item i {
+    flex-shrink: 0;
+}
+
+@media (max-width: 1000px) {
+    .certificaciones-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 760px) {
+    /* Conserva los enlaces disponibles también en pantallas pequeñas. */
+    .navegacion {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .enlaces {
+        display: flex;
+        flex: 1 1 100%;
+        justify-content: flex-start;
+        column-gap: 16px;
+        row-gap: 0;
+    }
+
+    .enlaces a {
+        font-size: 13px;
+        padding: 4px 0;
+    }
+
+    html {
+        scroll-padding-top: 160px;
+    }
+
+    .tarjeta-proyecto.proyecto-destacado {
+        grid-column: auto;
+    }
+}
+
+@media (max-width: 480px) {
+    .tarjeta-certificacion {
+        padding: 22px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        scroll-behavior: auto !important;
+        animation: none !important;
+        transition: none !important;
+    }
+}
+
+@media print {
+    .tarjeta-certificacion {
+        box-shadow: none;
+        break-inside: avoid;
+    }
+
+    .enlace-certificado {
+        display: none;
+    }
+}
+

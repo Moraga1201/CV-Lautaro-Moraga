@@ -1,635 +1,896 @@
 <!DOCTYPE html>
 <html lang="es">
-
-<head>
-    <meta charset="UTF-8">
-
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <meta
-        name="description"
-        content="Currículum de Lautaro Ezequiel Moraga, estudiante de Informática orientado a bases de datos, SQL y análisis de información."
-    >
-
-    <title>CV | Lautaro Ezequiel Moraga</title>
-
-    <link rel="stylesheet" href="styles.css">
-
-    <!-- Iconos profesionales de Font Awesome -->
-    <link
-        rel="stylesheet"
-        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
-    >
-</head>
-
-<body>
-
-    <!-- Barra superior de navegación -->
-    <nav class="navegacion">
-        <a href="#inicio" class="logo">LM</a>
-
-        <div class="enlaces">
-            <a href="#perfil">Perfil</a>
-            <a href="#tecnologias">Tecnologías</a>
-            <a href="#proyectos">Proyectos</a>
-            <a href="#educacion">Educación</a>
-            <a href="#contacto">Contacto</a>
-        </div>
-    </nav>
-
-    <main>
-
-        <!-- Presentación principal -->
-        <header class="hero" id="inicio">
-
-            <div class="hero-contenido">
-
-                <p class="presentacion">Hola, soy</p>
-
-                <h1>Lautaro Ezequiel Moraga</h1>
-
-                <h2>
-                    Estudiante de Informática orientado a
-                    <span>Bases de Datos y Análisis de Información</span>
-                </h2>
-
-                <p class="hero-descripcion">
-                    Estudiante de Analista Programador Universitario y
-                    Licenciatura en Informática, con conocimientos en SQL,
-                    diseño de bases de datos, programación y desarrollo de
-                    software.
-                </p>
-
-                <div class="botones">
-
-                    <a href="#contacto" class="boton boton-principal">
-                        <i class="fa-solid fa-envelope"></i>
-                        Contactarme
-                    </a>
-
-                    <a href="#proyectos" class="boton boton-secundario">
-                        <i class="fa-solid fa-code"></i>
-                        Ver proyectos
-                    </a>
-
-                </div>
-
-            </div>
-
-            <div class="hero-foto">
-                <div class="marco-foto">
-                    <img
-                        src="img/foto.jpg"
-                        alt="Fotografía de Lautaro Ezequiel Moraga"
-                    >
-                </div>
-            </div>
-
-        </header>
-
-        <!-- Información resumida -->
-       <section class="datos-rapidos">
-
-            <article>
-                <i class="fa-solid fa-location-dot"></i>
-
-                <div>
-                    <h3>Ubicación</h3>
-                    <p>Rawson, Chubut</p>
-                </div>
-            </article>
-
-            <article>
-                <i class="fa-solid fa-graduation-cap"></i>
-
-                <div>
-                    <h3>Formación</h3>
-                    <p>Informática</p>
-                </div>
-            </article>
-
-            <article>
-                <i class="fa-solid fa-code"></i>
-
-                <div>
-                    <h3>Orientación</h3>
-                    <p>Bases de datos y desarrollo de software</p>
-                </div>
-            </article>
-
-            <article>
-                <i class="fa-solid fa-clock"></i>
-
-                <div>
-                    <h3>Disponibilidad</h3>
-                    <p>Full time</p>
-                </div>
-            </article>
-
-</section>
-
-        <!-- Perfil profesional -->
-        <section class="seccion" id="perfil">
-
-            <div class="titulo-seccion">
-                <p>Sobre mí</p>
-                <h2>Perfil profesional</h2>
-            </div>
-
-            <div class="perfil-contenido">
-
-                <div class="perfil-texto">
-
-                    <p>
-                        Soy estudiante de la Tecnicatura en Analista
-                        Programador Universitario y de la Licenciatura en
-                        Informática en la Universidad Nacional de la Patagonia
-                        San Juan Bosco.
-                    </p>
-
-                    <p>
-                        Poseo conocimientos en diseño y administración de bases
-                        de datos, consultas SQL, programación, desarrollo de
-                        software y herramientas estadísticas. Me interesa
-                        especialmente transformar datos en información útil
-                        para apoyar la toma de decisiones.
-                    </p>
-
-                    <p>
-                        Me destaco por mi capacidad de adaptación, organización,
-                        compromiso, trabajo en equipo y aprendizaje continuo.
-                    </p>
-
-                </div>
-
-                <div class="perfil-destacados">
-
-                    <article>
-                        <i class="fa-solid fa-database"></i>
-
-                        <div>
-                            <h3>Bases de datos</h3>
-                            <p>
-                                Modelado, consultas SQL y manejo de bases
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <meta content="Portfolio de Lautaro Ezequiel Moraga, Analista Programador Universitario. Desarrollo de software, bases de datos y proyectos tecnológicos." name="description"/>
+  <title>
+   Lautaro Ezequiel Moraga | Analista Programador Universitario
+  </title>
+  <link href="styles.css" rel="stylesheet"/>
+  <!-- Iconos profesionales de Font Awesome -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <!-- Barra superior de navegación -->
+  <nav aria-label="Navegación principal" class="navegacion">
+   <a aria-label="Ir al inicio" class="logo" href="#inicio">
+    LM
+   </a>
+   <div class="enlaces">
+    <a href="#perfil">
+     Perfil
+    </a>
+    <a href="#tecnologias">
+     Tecnologías
+    </a>
+    <a href="#proyectos">
+     Proyectos
+    </a>
+    <a href="#educacion">
+     Educación
+    </a>
+    <a href="#certificaciones">
+     Certificaciones
+    </a>
+    <a href="#experiencia">
+     Experiencia
+    </a>
+    <a href="#contacto">
+     Contacto
+    </a>
+   </div>
+  </nav>
+  <main>
+   <!-- Presentación principal -->
+   <header class="hero" id="inicio">
+    <div class="hero-contenido">
+     <p class="presentacion">
+      Hola, soy
+     </p>
+     <h1>
+      Lautaro Ezequiel Moraga
+     </h1>
+     <h2>
+      <span>
+       Analista Programador Universitario
+      </span>
+      <br/>
+      Desarrollo de software y bases de datos
+     </h2>
+     <p class="hero-descripcion">
+      Graduado en 2026 de la Universidad Nacional de la Patagonia San Juan Bosco. Actualmente curso cuarto año de la Licenciatura en Sistemas, con conocimientos en desarrollo Full Stack, bases de datos e ingeniería de software.
+     </p>
+     <div class="botones">
+      <a class="boton boton-principal" href="#contacto">
+       <i aria-hidden="true" class="fa-solid fa-envelope">
+       </i>
+       Contactarme
+      </a>
+      <a class="boton boton-secundario" href="#proyectos">
+       <i aria-hidden="true" class="fa-solid fa-code">
+       </i>
+       Ver proyectos
+      </a>
+      <a class="boton boton-secundario" download="" href="CV_Lautaro_Moraga.pdf">
+       <i aria-hidden="true" class="fa-solid fa-download">
+       </i>
+       Descargar CV
+      </a>
+     </div>
+    </div>
+    <div class="hero-foto">
+     <div class="marco-foto">
+      <img alt="Fotografía de Lautaro Ezequiel Moraga" src="img/foto.jpg"/>
+     </div>
+    </div>
+   </header>
+   <!-- Información resumida -->
+   <section class="datos-rapidos">
+    <article>
+     <i aria-hidden="true" class="fa-solid fa-location-dot">
+     </i>
+     <div>
+      <h3>
+       Ubicación
+      </h3>
+      <p>
+       Rawson, Chubut
+      </p>
+     </div>
+    </article>
+    <article>
+     <i aria-hidden="true" class="fa-solid fa-graduation-cap">
+     </i>
+     <div>
+      <h3>
+       Formación
+      </h3>
+      <p>
+       APU · Graduado en 2026
+      </p>
+     </div>
+    </article>
+    <article>
+     <i aria-hidden="true" class="fa-solid fa-code">
+     </i>
+     <div>
+      <h3>
+       Orientación
+      </h3>
+      <p>
+       Bases de datos y desarrollo de software
+      </p>
+     </div>
+    </article>
+    <article>
+     <i aria-hidden="true" class="fa-solid fa-clock">
+     </i>
+     <div>
+      <h3>
+       Disponibilidad
+      </h3>
+      <p>
+       Full time
+      </p>
+     </div>
+    </article>
+   </section>
+   <!-- Perfil profesional -->
+   <section class="seccion" id="perfil">
+    <div class="titulo-seccion">
+     <p>
+      Sobre mí
+     </p>
+     <h2>
+      Perfil profesional
+     </h2>
+    </div>
+    <div class="perfil-contenido">
+     <div class="perfil-texto">
+      <p>
+       Soy Analista Programador Universitario, graduado en 2026 de la Universidad Nacional de la Patagonia San Juan Bosco, donde actualmente curso cuarto año de la Licenciatura en Sistemas.
+      </p>
+      <p>
+       Cuento con conocimientos en desarrollo Full Stack, diseño y modelado de bases de datos, programación orientada a objetos, arquitectura de software, ingeniería de requerimientos y metodologías ágiles.
+      </p>
+      <p>
+       Tengo experiencia académica en proyectos colaborativos, desarrollo de aplicaciones web, APIs REST, control de versiones y herramientas de inteligencia artificial aplicadas al desarrollo de software.
+      </p>
+      <p>
+       Me destaco por mi capacidad de adaptación, organización, liderazgo, compromiso, trabajo en equipo y aprendizaje continuo.
+      </p>
+     </div>
+     <div class="perfil-destacados">
+      <article>
+       <i aria-hidden="true" class="fa-solid fa-database">
+       </i>
+       <div>
+        <h3>
+         Bases de datos
+        </h3>
+        <p>
+         Modelado, consultas SQL y manejo de bases
                                 relacionales y no relacionales.
-                            </p>
-                        </div>
-                    </article>
-
-                    <article>
-                        <i class="fa-solid fa-laptop-code"></i>
-
-                        <div>
-                            <h3>Desarrollo de software</h3>
-                            <p>
-                                Experiencia académica en aplicaciones web,
+        </p>
+       </div>
+      </article>
+      <article>
+       <i aria-hidden="true" class="fa-solid fa-laptop-code">
+       </i>
+       <div>
+        <h3>
+         Desarrollo de software
+        </h3>
+        <p>
+         Experiencia académica en aplicaciones web,
                                 APIs y programación orientada a objetos.
-                            </p>
-                        </div>
-                    </article>
-
-                    <article>
-                        <i class="fa-solid fa-chart-column"></i>
-
-                        <div>
-                            <h3>Análisis de información</h3>
-                            <p>
-                                Conocimientos en herramientas estadísticas y
+        </p>
+       </div>
+      </article>
+      <article>
+       <i aria-hidden="true" class="fa-solid fa-chart-column">
+       </i>
+       <div>
+        <h3>
+         Análisis de información
+        </h3>
+        <p>
+         Conocimientos en herramientas estadísticas y
                                 procesamiento de información.
-                            </p>
-                        </div>
-                    </article>
-
-                </div>
-
-            </div>
-
-        </section>
-
-        <!-- Tecnologías -->
-        <section class="seccion fondo-alternativo" id="tecnologias">
-
-            <div class="titulo-seccion">
-                <p>Conocimientos técnicos</p>
-                <h2>Tecnologías y herramientas</h2>
-            </div>
-
-            <div class="grupos-tecnologias">
-
-                <article class="grupo-tecnologia">
-
-                    <div class="grupo-encabezado">
-                        <i class="fa-solid fa-database"></i>
-                        <h3>Datos y bases de datos</h3>
-                    </div>
-
-                    <div class="etiquetas">
-                        <span>SQL</span>
-                        <span>PostgreSQL</span>
-                        <span>MySQL</span>
-                        <span>MongoDB</span>
-                        <span>CockroachDB</span>
-                    </div>
-
-                </article>
-
-                <article class="grupo-tecnologia">
-
-                    <div class="grupo-encabezado">
-                        <i class="fa-solid fa-code"></i>
-                        <h3>Programación</h3>
-                    </div>
-
-                    <div class="etiquetas">
-                        <span>Python</span>
-                        <span>Java</span>
-                        <span>C</span>
-                        <span>C#</span>
-                        <span>JavaScript</span>
-                        <span>PHP</span>
-                    </div>
-
-                </article>
-
-                <article class="grupo-tecnologia">
-
-                    <div class="grupo-encabezado">
-                        <i class="fa-solid fa-globe"></i>
-                        <h3>Desarrollo web</h3>
-                    </div>
-
-                    <div class="etiquetas">
-                        <span>HTML</span>
-                        <span>CSS</span>
-                        <span>React</span>
-                        <span>Django</span>
-                        <span>FastAPI</span>
-                    </div>
-
-                </article>
-
-                <article class="grupo-tecnologia">
-
-                    <div class="grupo-encabezado">
-                        <i class="fa-solid fa-screwdriver-wrench"></i>
-                        <h3>Metodologías y herramientas</h3>
-                    </div>
-
-                    <div class="etiquetas">
-                        <span>Git</span>
-                        <span>Google Drive</span>
-                        <span>POO</span>
-                        <span>Metodologías ágiles</span>
-                        <span>Ingeniería de requerimientos</span>
-                    </div>
-
-                </article>
-
-                <article class="grupo-tecnologia estadistica">
-
-                    <div class="grupo-encabezado">
-                        <i class="fa-solid fa-chart-column"></i>
-                        <h3>Herramientas de uso estadistico</h3>
-                    </div>
-
-                    <div class="etiquetas">
-                        <span>R studio</span>
-                        <span>Statgraphics</span>
-                    </div>
-                </article>
-
-            </div>
-
-        </section>
-
-        <!-- Proyectos -->
-        <section class="seccion" id="proyectos">
-
-            <div class="titulo-seccion">
-                <p>Experiencia práctica</p>
-                <h2>Proyectos destacados</h2>
-            </div>
-
-            <div class="proyectos-grid">
-
-                <article class="tarjeta-proyecto">
-
-                    <div class="icono-proyecto">
-                        <i class="fa-solid fa-square-poll-vertical"></i>
-                    </div>
-
-                    <h3>Sistema de encuestas universitarias</h3>
-
-                    <p>
-                        Desarrollo académico de una aplicación para crear,
+        </p>
+       </div>
+      </article>
+      <article>
+       <i aria-hidden="true" class="fa-solid fa-people-group">
+       </i>
+       <div>
+        <h3>
+         Trabajo colaborativo
+        </h3>
+        <p>
+         Desarrollo en equipo, metodologías ágiles, control de versiones y representación estudiantil.
+        </p>
+       </div>
+      </article>
+     </div>
+    </div>
+   </section>
+   <!-- Tecnologías -->
+   <section class="seccion fondo-alternativo" id="tecnologias">
+    <div class="titulo-seccion">
+     <p>
+      Conocimientos técnicos
+     </p>
+     <h2>
+      Tecnologías y herramientas
+     </h2>
+    </div>
+    <div class="grupos-tecnologias">
+     <article class="grupo-tecnologia">
+      <div class="grupo-encabezado">
+       <i aria-hidden="true" class="fa-solid fa-database">
+       </i>
+       <h3>
+        Datos y bases de datos
+       </h3>
+      </div>
+      <div class="etiquetas">
+       <span>
+        SQL
+       </span>
+       <span>
+        PostgreSQL
+       </span>
+       <span>
+        MySQL
+       </span>
+       <span>
+        MongoDB
+       </span>
+       <span>
+        CockroachDB
+       </span>
+       <span>
+        SQLite
+       </span>
+      </div>
+     </article>
+     <article class="grupo-tecnologia">
+      <div class="grupo-encabezado">
+       <i aria-hidden="true" class="fa-solid fa-code">
+       </i>
+       <h3>
+        Programación
+       </h3>
+      </div>
+      <div class="etiquetas">
+       <span>
+        Python
+       </span>
+       <span>
+        Java
+       </span>
+       <span>
+        C
+       </span>
+       <span>
+        C#
+       </span>
+       <span>
+        JavaScript
+       </span>
+       <span>
+        TypeScript
+       </span>
+       <span>
+        PHP
+       </span>
+      </div>
+     </article>
+     <article class="grupo-tecnologia">
+      <div class="grupo-encabezado">
+       <i aria-hidden="true" class="fa-solid fa-globe">
+       </i>
+       <h3>
+        Desarrollo web
+       </h3>
+      </div>
+      <div class="etiquetas">
+       <span>
+        HTML5
+       </span>
+       <span>
+        CSS3
+       </span>
+       <span>
+        React
+       </span>
+       <span>
+        Django
+       </span>
+       <span>
+        FastAPI
+       </span>
+       <span>
+        Vite
+       </span>
+       <span>
+        Chakra UI
+       </span>
+       <span>
+        SQLAlchemy
+       </span>
+       <span>
+        APIs REST
+       </span>
+      </div>
+     </article>
+     <article class="grupo-tecnologia">
+      <div class="grupo-encabezado">
+       <i aria-hidden="true" class="fa-solid fa-screwdriver-wrench">
+       </i>
+       <h3>
+        Ingeniería de software
+       </h3>
+      </div>
+      <div class="etiquetas">
+       <span>
+        Git
+       </span>
+       <span>
+        GitHub
+       </span>
+       <span>
+        Scrum
+       </span>
+       <span>
+        POO
+       </span>
+       <span>
+        UML
+       </span>
+       <span>
+        Patrones de diseño
+       </span>
+       <span>
+        Ingeniería de requerimientos
+       </span>
+      </div>
+     </article>
+     <article class="grupo-tecnologia">
+      <div class="grupo-encabezado">
+       <i aria-hidden="true" class="fa-solid fa-robot">
+       </i>
+       <h3>
+        Inteligencia artificial aplicada
+       </h3>
+      </div>
+      <div class="etiquetas">
+       <span>
+        ChatGPT
+       </span>
+       <span>
+        Codex
+       </span>
+       <span>
+        OpenCode
+       </span>
+       <span>
+        Vibe Coding
+       </span>
+       <span>
+        Diseño de prompts
+       </span>
+      </div>
+     </article>
+     <article class="grupo-tecnologia">
+      <div class="grupo-encabezado">
+       <i aria-hidden="true" class="fa-solid fa-desktop">
+       </i>
+       <h3>
+        Sistemas operativos
+       </h3>
+      </div>
+      <div class="etiquetas">
+       <span>
+        Windows
+       </span>
+       <span>
+        Linux
+       </span>
+       <span>
+        Ubuntu
+       </span>
+       <span>
+        Fedora
+       </span>
+      </div>
+     </article>
+     <article class="grupo-tecnologia">
+      <div class="grupo-encabezado">
+       <i aria-hidden="true" class="fa-solid fa-vial">
+       </i>
+       <h3>
+        Pruebas de software
+       </h3>
+      </div>
+      <div class="etiquetas">
+       <span>
+        Pytest
+       </span>
+       <span>
+        Vitest
+       </span>
+       <span>
+        Pruebas unitarias
+       </span>
+       <span>
+        Depuración
+       </span>
+      </div>
+     </article>
+     <article class="grupo-tecnologia">
+      <div class="grupo-encabezado">
+       <i aria-hidden="true" class="fa-solid fa-chart-column">
+       </i>
+       <h3>
+        Herramientas estadísticas
+       </h3>
+      </div>
+      <div class="etiquetas">
+       <span>
+        RStudio
+       </span>
+       <span>
+        Statgraphics
+       </span>
+      </div>
+     </article>
+    </div>
+   </section>
+   <!-- Proyectos -->
+   <section class="seccion" id="proyectos">
+    <div class="titulo-seccion">
+     <p>
+      Experiencia práctica
+     </p>
+     <h2>
+      Proyectos destacados
+     </h2>
+    </div>
+    <div class="proyectos-grid">
+     <article class="tarjeta-proyecto proyecto-destacado">
+      <div class="icono-proyecto">
+       <i aria-hidden="true" class="fa-solid fa-layer-group">
+       </i>
+      </div>
+      <h3>
+       SAIA — Sistema de gestión alimentaria
+      </h3>
+      <p>
+       Proyecto universitario de desarrollo colaborativo de un sistema de gestión de procesos, seguridad alimentaria y trazabilidad (2026).
+      </p>
+      <ul>
+       <li>
+        Desarrollo de funcionalidades de gestión de stock, insumos, equipos y checklists diarios.
+       </li>
+       <li>
+        Implementación de borradores de rotulado, declaración de alérgenos y condiciones de conservación, y previsualización de rótulos.
+       </li>
+       <li>
+        Integración de frontend y backend mediante APIs REST, pruebas de software y control de versiones.
+       </li>
+      </ul>
+      <div class="tecnologias-proyecto">
+       <span>
+        Python
+       </span>
+       <span>
+        FastAPI
+       </span>
+       <span>
+        React
+       </span>
+       <span>
+        TypeScript
+       </span>
+       <span>
+        SQLAlchemy
+       </span>
+       <span>
+        SQLite
+       </span>
+       <span>
+        Chakra UI
+       </span>
+       <span>
+        Git
+       </span>
+       <span>
+        Scrum
+       </span>
+      </div>
+     </article>
+     <article class="tarjeta-proyecto">
+      <div class="icono-proyecto">
+       <i aria-hidden="true" class="fa-solid fa-square-poll-vertical">
+       </i>
+      </div>
+      <h3>
+       Sistema de encuestas universitarias
+      </h3>
+      <p>
+       Desarrollo académico de una aplicación para crear,
                         completar y administrar encuestas e informes
                         universitarios.
-                    </p>
-
-                    <ul>
-                        <li>Diseño y modelado de la base de datos.</li>
-                        <li>Desarrollo de API REST.</li>
-                        <li>Gestión de usuarios, encuestas y respuestas.</li>
-                    </ul>
-
-                    <div class="tecnologias-proyecto">
-                        <span>FastAPI</span>
-                        <span>React</span>
-                        <span>SQLAlchemy</span>
-                        <span>SQL</span>
-                    </div>
-
-                </article>
-
-                <article class="tarjeta-proyecto">
-
-                    <div class="icono-proyecto">
-                        <i class="fa-solid fa-server"></i>
-                    </div>
-
-                    <h3>Clúster local con CockroachDB</h3>
-
-                    <p>
-                        Implementación de un clúster distribuido compuesto por
+      </p>
+      <ul>
+       <li>
+        Diseño y modelado de la base de datos.
+       </li>
+       <li>
+        Desarrollo de API REST.
+       </li>
+       <li>
+        Gestión de usuarios, encuestas y respuestas.
+       </li>
+      </ul>
+      <div class="tecnologias-proyecto">
+       <span>
+        FastAPI
+       </span>
+       <span>
+        React
+       </span>
+       <span>
+        SQLAlchemy
+       </span>
+       <span>
+        SQL
+       </span>
+      </div>
+     </article>
+     <article class="tarjeta-proyecto">
+      <div class="icono-proyecto">
+       <i aria-hidden="true" class="fa-solid fa-server">
+       </i>
+      </div>
+      <h3>
+       Clúster local con CockroachDB
+      </h3>
+      <p>
+       Implementación de un clúster distribuido compuesto por
                         varios nodos para estudiar disponibilidad y tolerancia
                         a fallos.
-                    </p>
-
-                    <ul>
-                        <li>Creación e inicialización de nodos.</li>
-                        <li>Simulación de caída y recuperación.</li>
-                        <li>Incorporación de nuevos nodos al clúster.</li>
-                    </ul>
-
-                    <div class="tecnologias-proyecto">
-                        <span>CockroachDB</span>
-                        <span>SQL</span>
-                        <span>Bases distribuidas</span>
-                    </div>
-
-                </article>
-
-                <article class="tarjeta-proyecto">
-
-                    <div class="icono-proyecto">
-                        <i class="fa-solid fa-leaf"></i>
-                    </div>
-
-                    <h3>Implementación de MongoDB</h3>
-
-                    <p>
-                        Instalación y configuración de una base de datos
+      </p>
+      <ul>
+       <li>
+        Creación e inicialización de nodos.
+       </li>
+       <li>
+        Simulación de caída y recuperación.
+       </li>
+       <li>
+        Incorporación de nuevos nodos al clúster.
+       </li>
+      </ul>
+      <div class="tecnologias-proyecto">
+       <span>
+        CockroachDB
+       </span>
+       <span>
+        SQL
+       </span>
+       <span>
+        Bases distribuidas
+       </span>
+      </div>
+     </article>
+     <article class="tarjeta-proyecto">
+      <div class="icono-proyecto">
+       <i aria-hidden="true" class="fa-solid fa-leaf">
+       </i>
+      </div>
+      <h3>
+       Implementación de MongoDB
+      </h3>
+      <p>
+       Instalación y configuración de una base de datos
                         documental para estudiar almacenamiento y consultas
                         sobre información no relacional.
-                    </p>
-
-                    <ul>
-                        <li>Creación de bases y colecciones.</li>
-                        <li>Inserción y consulta de documentos.</li>
-                        <li>Administración mediante MongoDB Compass.</li>
-                    </ul>
-
-                    <div class="tecnologias-proyecto">
-                        <span>MongoDB</span>
-                        <span>MongoDB Compass</span>
-                        <span>NoSQL</span>
-                    </div>
-
-                </article>
-
-            </div>
-
-        </section>
-
-        <!-- Educación -->
-        <section class="seccion fondo-alternativo" id="educacion">
-
-            <div class="titulo-seccion">
-                <p>Formación</p>
-                <h2>Educación</h2>
-            </div>
-
-            <div class="linea-tiempo">
-
-                <article class="elemento-tiempo">
-
-                    <div class="punto-tiempo"></div>
-
-                    <div class="contenido-tiempo">
-                        <span>Actualmente</span>
-
-                        <h3>
-                            Analista Programador Universitario y Licenciatura
-                            en Informática
-                        </h3>
-
-                        <h4>
-                            Universidad Nacional de la Patagonia San Juan Bosco
-                        </h4>
-
-                        <p>
-                            Formación en programación, bases de datos,
-                            desarrollo de software, sistemas operativos,
-                            ingeniería de requerimientos y análisis de
-                            información.
-                        </p>
-                    </div>
-
-                </article>
-
-                <article class="elemento-tiempo">
-
-                    <div class="punto-tiempo"></div>
-
-                    <div class="contenido-tiempo">
-                        <span>Formación finalizada</span>
-
-                        <h3>Maestro Mayor de Obras</h3>
-
-                        <h4>Colegio Politécnico de Rawson</h4>
-
-                        <p>
-                            Formación técnica en elaboración de planos,
+      </p>
+      <ul>
+       <li>
+        Creación de bases y colecciones.
+       </li>
+       <li>
+        Inserción y consulta de documentos.
+       </li>
+       <li>
+        Administración mediante MongoDB Compass.
+       </li>
+      </ul>
+      <div class="tecnologias-proyecto">
+       <span>
+        MongoDB
+       </span>
+       <span>
+        MongoDB Compass
+       </span>
+       <span>
+        NoSQL
+       </span>
+      </div>
+     </article>
+    </div>
+   </section>
+   <!-- Educación -->
+   <section class="seccion fondo-alternativo" id="educacion">
+    <div class="titulo-seccion">
+     <p>
+      Formación
+     </p>
+     <h2>
+      Educación
+     </h2>
+    </div>
+    <div class="linea-tiempo">
+     <article class="elemento-tiempo">
+      <div class="punto-tiempo">
+      </div>
+      <div class="contenido-tiempo">
+       <span>
+        Graduado · 2026
+       </span>
+       <h3>
+        Analista Programador Universitario
+       </h3>
+       <h4>
+        Universidad Nacional de la Patagonia San Juan Bosco
+       </h4>
+       <p>
+        Título universitario obtenido en 2026. Formación en programación, bases de datos, desarrollo de software y análisis de sistemas.
+       </p>
+      </div>
+     </article>
+     <article class="elemento-tiempo">
+      <div class="punto-tiempo">
+      </div>
+      <div class="contenido-tiempo">
+       <span>
+        En curso · 4.º año
+       </span>
+       <h3>
+        Licenciatura en Sistemas
+       </h3>
+       <h4>
+        Universidad Nacional de la Patagonia San Juan Bosco
+       </h4>
+       <p>
+        Formación en ingeniería de software, sistemas operativos, ingeniería de requerimientos y análisis de información.
+       </p>
+      </div>
+     </article>
+     <article class="elemento-tiempo">
+      <div class="punto-tiempo">
+      </div>
+      <div class="contenido-tiempo">
+       <span>
+        Formación finalizada
+       </span>
+       <h3>
+        Maestro Mayor de Obras
+       </h3>
+       <h4>
+        Colegio Politécnico de Rawson
+       </h4>
+       <p>
+        Formación técnica en elaboración de planos,
                             documentación de obras y representación
                             arquitectónica.
-                        </p>
-                    </div>
-
-                </article>
-
-                <article class="elemento-tiempo">
-
-                    <div class="punto-tiempo"></div>
-
-                    <div class="contenido-tiempo">
-                        <span>En formación</span>
-
-                        <h3>Idioma inglés</h3>
-
-                        <h4>
-                            Universidad Nacional de la Patagonia San Juan Bosco
-                        </h4>
-
-                        <p>
-                            Formación complementaria para fortalecer la
+       </p>
+      </div>
+     </article>
+     <article class="elemento-tiempo">
+      <div class="punto-tiempo">
+      </div>
+      <div class="contenido-tiempo">
+       <span>
+        En formación
+       </span>
+       <h3>
+        Idioma inglés
+       </h3>
+       <h4>
+        Universidad Nacional de la Patagonia San Juan Bosco
+       </h4>
+       <p>
+        Formación complementaria para fortalecer la
                             comunicación y comprensión del idioma.
-                        </p>
-                    </div>
-
-                </article>
-
-            </div>
-
-        </section>
-
-        <!-- Experiencia -->
-        <section class="seccion" id="experiencia">
-
-            <div class="titulo-seccion">
-                <p>Trayectoria</p>
-                <h2>Experiencia</h2>
-            </div>
-
-            <article class="experiencia">
-
-                <div class="experiencia-encabezado">
-
-                    <div>
-                        <h3>
-                            Maestro Mayor de Obras — Proyectos independientes
-                        </h3>
-
-                        <p>Rawson, Chubut</p>
-                    </div>
-
-                    <span>2020</span>
-
-                </div>
-
-                <ul>
-                    <li>
-                        Realización de planos de obra de hasta 80 m²,
+       </p>
+      </div>
+     </article>
+    </div>
+   </section>
+   <section class="seccion" id="certificaciones">
+    <div class="titulo-seccion">
+     <p>
+      Capacitación profesional
+     </p>
+     <h2>
+      Certificaciones
+     </h2>
+    </div>
+    <div class="certificaciones-grid">
+     <article class="tarjeta-certificacion">
+      <div class="icono-certificacion">
+       <i aria-hidden="true" class="fa-solid fa-award">
+       </i>
+      </div>
+      <div class="contenido-certificacion">
+       <h3>
+        Diseño Web y Vibe Coding
+       </h3>
+       <p class="institucion-certificacion">
+        Gobierno de la Provincia del Chubut
+       </p>
+       <p class="fecha-certificacion">
+        Diciembre de 2026
+       </p>
+       <p class="descripcion-certificacion">
+        Desarrollo web con HTML y CSS e inteligencia artificial aplicada a la programación.
+       </p>
+      </div>
+     </article>
+    </div>
+   </section>
+   <!-- Experiencia -->
+   <section class="seccion fondo-alternativo" id="experiencia">
+    <div class="titulo-seccion">
+     <p>
+      Trayectoria
+     </p>
+     <h2>
+      Experiencia
+     </h2>
+    </div>
+    <article class="experiencia">
+     <div class="experiencia-encabezado">
+      <div>
+       <h3>
+        Presidente del Centro de Estudiantes — Facultad de Ingeniería
+       </h3>
+       <p>
+        Universidad Nacional de la Patagonia San Juan Bosco
+       </p>
+      </div>
+      <span>
+       2025
+      </span>
+     </div>
+     <ul>
+      <li>
+       Representación estudiantil y participación en actividades institucionales.
+      </li>
+      <li>
+       Organización, comunicación, coordinación y trabajo en equipo.
+      </li>
+     </ul>
+    </article>
+    <article class="experiencia">
+     <div class="experiencia-encabezado">
+      <div>
+       <h3>
+        Maestro Mayor de Obras — Proyectos independientes
+       </h3>
+       <p>
+        Rawson, Chubut
+       </p>
+      </div>
+      <span>
+       2020
+      </span>
+     </div>
+     <ul>
+      <li>
+       Realización de planos de obra de hasta 80 m²,
                         aplicando normativa vigente y criterios técnicos.
-                    </li>
-
-                    <li>
-                        Relevamiento de hechos existentes para actualización
+      </li>
+      <li>
+       Relevamiento de hechos existentes para actualización
                         de planos y documentación.
-                    </li>
-
-                    <li>
-                        Manejo de herramientas de dibujo técnico y
+      </li>
+      <li>
+       Manejo de herramientas de dibujo técnico y
                         representación arquitectónica.
-                    </li>
-                </ul>
-
-            </article>
-
-        </section>
-
-        <!-- Actualmente aprendiendo -->
-        <section class="seccion aprendizaje">
-
-            <div class="titulo-seccion">
-                <p>Desarrollo profesional</p>
-                <h2>Actualmente aprendiendo</h2>
-            </div>
-
-            <p class="aprendizaje-introduccion">
-                Actualmente estoy fortaleciendo mis conocimientos en sistemas de
-                informacion geografica y en tecnologias orientadas a bases de datos
-                distribuidas.
-            </p>
-
-            <div class="aprendizaje-grid">
-
-                <article>
-                    <i class="fa-solid fa-map-location-dot"></i>
-                    <h3>Sistemas GIS</h3>
-                    <p>
-                        Analisis, procesamiento y representacion de informacion
-                        geografica mediante sistemas de informacion geografica.
-                    </p>
-                </article>
-
-                <article>
-                    <i class="fa-solid fa-server"></i>
-                    <h3>CockroachDB</h3>
-                    <p>
-                        Implementacion de sistemas de bases de datos distribuidas,
-                        administracion de nodos, alta disponibilidad y tolerancia 
-                        a fallos.
-                    </p>
-                </article>
-
-            </div>
-
-        </section>
-
-        <!-- Contacto -->
-        <section class="contacto" id="contacto">
-
-            <div class="contacto-contenido">
-
-                <div>
-                    <p class="contacto-etiqueta">Contacto</p>
-
-                    <h2>Estoy interesado en formar parte del equipo</h2>
-
-                    <p>
-                        Cuento con disponibilidad horaria full time y un gran motivacion
-                        para continuar aprendiendo y desarrollandome profesionalmente
-                        en analisis de datos, bases de datos y desarrollo de software.
-                    </p>
-                </div>
-
-                <div class="contacto-enlaces">
-
-                    <a href="mailto:lautaromoraga12@gmail.com">
-                        <i class="fa-solid fa-envelope"></i>
-
-                        <span>
-                            <small>Correo electrónico</small>
-                            lautaromoraga12@gmail.com
-                        </span>
-                    </a>
-
-                    <a href="tel:+542804955292">
-                        <i class="fa-solid fa-phone"></i>
-
-                        <span>
-                            <small>Teléfono</small>
-                            280 495-5292
-                        </span>
-                    </a>
-
-                    <div class="contacto-item">
-                        <i class="fa-solid fa-location-dot"></i>
-
-                        <span>
-                            <small>Ubicación</small>
-                            Rawson, Chubut
-                        </span>
-                    </div>
-
-                </div>
-
-            </div>
-
-        </section>
-
-    </main>
-
-    <footer>
-        <p>
-            Desarrollado en HTML y CSS por Lautaro Ezequiel Moraga
-        </p>
-
-        <a href="#inicio" aria-label="Volver al inicio">
-            <i class="fa-solid fa-arrow-up"></i>
-        </a>
-    </footer>
-
-</body>
-
+      </li>
+     </ul>
+    </article>
+   </section>
+   <!-- Actualmente aprendiendo -->
+   <section class="seccion aprendizaje">
+    <div class="titulo-seccion">
+     <p>
+      Desarrollo profesional
+     </p>
+     <h2>
+      Actualmente aprendiendo
+     </h2>
+    </div>
+    <p class="aprendizaje-introduccion">
+     Actualmente estoy fortaleciendo mis conocimientos en sistemas de información geográfica y tecnologías orientadas a bases de datos distribuidas.
+    </p>
+    <div class="aprendizaje-grid">
+     <article>
+      <i aria-hidden="true" class="fa-solid fa-map-location-dot">
+      </i>
+      <h3>
+       Sistemas GIS
+      </h3>
+      <p>
+       Análisis, procesamiento y representación de información geográfica mediante sistemas GIS.
+      </p>
+     </article>
+     <article>
+      <i aria-hidden="true" class="fa-solid fa-server">
+      </i>
+      <h3>
+       CockroachDB
+      </h3>
+      <p>
+       Implementación de sistemas de bases de datos distribuidas, administración de nodos, alta disponibilidad y tolerancia a fallos.
+      </p>
+     </article>
+    </div>
+   </section>
+   <!-- Contacto -->
+   <section class="contacto" id="contacto">
+    <div class="contacto-contenido">
+     <div>
+      <p class="contacto-etiqueta">
+       Contacto
+      </p>
+      <h2>
+       Abierto a nuevas oportunidades profesionales
+      </h2>
+      <p>
+       Cuento con disponibilidad horaria full time y motivación para seguir desarrollándome profesionalmente. Me interesa aportar soluciones tecnológicas y trabajar en equipo en proyectos de desarrollo de software, bases de datos y análisis de información.
+      </p>
+     </div>
+     <div class="contacto-enlaces">
+      <a href="mailto:lautaromoragait@gmail.com">
+       <i aria-hidden="true" class="fa-solid fa-envelope">
+       </i>
+       <span>
+        <small>
+         Correo electrónico
+        </small>
+        lautaromoragait@gmail.com
+       </span>
+      </a>
+      <div class="contacto-item">
+       <i aria-hidden="true" class="fa-solid fa-location-dot">
+       </i>
+       <span>
+        <small>
+         Ubicación
+        </small>
+        Rawson, Chubut
+       </span>
+      </div>
+     </div>
+    </div>
+   </section>
+  </main>
+  <footer>
+   <p>
+    Desarrollado en HTML y CSS por Lautaro Ezequiel Moraga
+   </p>
+   <a aria-label="Volver al inicio" href="#inicio">
+    <i aria-hidden="true" class="fa-solid fa-arrow-up">
+    </i>
+   </a>
+  </footer>
+ </body>
 </html>
